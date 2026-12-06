@@ -19,6 +19,7 @@
 -- This example changes SUPER+SPACE from the launcher to the Omarchy root menu.
 -- hl.unbind("SUPER + SPACE")
 -- o.bind("SUPER + SPACE", "Omarchy menu", "omarchy-menu toggle root")
+hl.unbind("SUPER + W") --Unbind extra close key
 
 -- Disable a default binding without replacing it.
 -- hl.unbind("SUPER + SHIFT + B")

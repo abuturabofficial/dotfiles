@@ -70,6 +70,15 @@ hl.on("window.title", function(w)
 	end
 end)
 
+-- Float Megasync Windows
+hl.window_rule({
+	name = "float-megasync",
+	match = { class = "^(megasync)$" },
+	float = true,
+	center = true,
+	size = "398 564",
+})
+
 -- Opt another application in to Omarchy's standard transparency.
 -- Find its class with: hyprctl clients
 -- o.transparent_window("my-app")
